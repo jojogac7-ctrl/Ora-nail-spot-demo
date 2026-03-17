@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ora Nail Spot | Healthy Nails. Healthy Scalp. Stronger Hair.</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --nude:       #E8D5C4;
+    --nude-dark:  #C4A882;
+    --nude-pale:  #F9F3EE;
+    --rose:       #C4857A;
+    --rose-pale:  #F5E8E5;
+    --rose-dark:  #9E5E54;
+    --gold:       #C9A96E;
+    --gold-light: #E8CFA0;
+    --cream:      #FBF7F2;
+    --white:      #FFFFFF;
+    --dark:       #1C1410;
+    --brown:      #4A3728;
+    --muted:      #9B8578;
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+  }
+
+  /* ===== NAV ===== */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 200;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4rem;
+    background: rgba(251,247,242,0.96);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(196,168,130,0.2);
+  }
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    gap: 1px;
+  }
+
+  .logo-main {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--dark);
+    letter-spacing: 0.08em;
+    line-height: 1;
+  }
+
+  .logo-main span { color: var(--rose); }
+
+  .logo-sub {
+    font-size: 0.55rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+
+  .nav-links a {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--brown);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--rose); }
+
+  .nav-book {
+    background: var(--dark) !important;
+    color: var(--cream) !important;
+    padding: 0.6rem 1.6rem !important;
+    letter-spacing: 0.15em !important;
+    border-radius: 0 !important;
+    transition: background 0.2s !important;
+  }
+
+  .nav-book:hover { background: var(--brown) !important; }
+
+  /* ===== HERO ===== */
+  .hero {
+    margin-top: 72px;
+    min-height: calc(100vh - 72px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--cream);
+    overflow: hidden;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5rem 4.5rem 5rem 5rem;
+    position: relative;
+  }
+
+  /* decorative line */
+  .hero-left::after {
+    content: '';
+    position: absolute;
+    right: 0; top: 10%; bottom: 10%;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, rgba(196,168,130,0.3), transparent);
+  }
+
+  .hero-kicker {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--rose);
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-kicker::before {
+    content: '';
+    display: block;
+    width: 2rem; height: 1px;
+    background: var(--rose);
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5.5rem;
+    font-weight: 300;
+    line-height: 1;
+    color: var(--dark);
+    letter-spacing: -0.01em;
+    margin-bottom: 2rem;
+  }
+
+  .hero h1 .italic {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--rose);
+    display: block;
+  }
+
+  .hero h1 .light {
+    font-weight: 300;
+    color: var(--nude-dark);
+  }
+
+  .hero-desc {
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.9;
+    max-width: 400px;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-actions { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+
+  .btn-dark {
+    background: var(--dark);
+    color: var(--cream);
+    padding: 0.9rem 2.2rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+    display: inline-block;
+  }
+
+  .btn-dark:hover { background: var(--brown); }
+
+  .btn-outline {
+    border: 1px solid var(--nude-dark);
+    color: var(--brown);
+    padding: 0.9rem 2.2rem;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.2s;
+    display: inline-block;
+  }
+
+  .btn-outline:hover { background: var(--nude-pale); }
+
+  .hero-stats {
+    display: flex;
+    gap: 3rem;
+    margin-top: 3.5rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid rgba(196,168,130,0.25);
+  }
+
+  .stat-n {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.4rem;
+    font-weight: 500;
+    color: var(--rose);
+    line-height: 1;
+  }
+
+  .stat-l {
+    font-size: 0.62rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 0.3rem;
+  }
+
+  /* Hero right — editorial collage */
+  .hero-right {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 4px;
+    background: var(--nude-pale);
+  }
+
+  .hi-1 {
+    background: url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=85') center/cover;
+    grid-row: span 2;
+  }
+
+  .hi-2 {
+    background: url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80') center 20%/cover;
+    background-image: url('https://images.unsplash.com/photo-1604902396830-aca29e19b067?w=400&q=80');
+  }
+
+  .hi-3 {
+    background: var(--rose-pale);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 0.4rem;
+    padding: 1.5rem;
+  }
+
+  .hi-3 .big-letter {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4.5rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--rose);
+    line-height: 1;
+  }
+
+  .hi-3 .small-text {
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--rose-dark);
+  }
+
+  /* ===== MARQUEE ===== */
+  .marquee-wrap {
+    background: var(--dark);
+    padding: 0.8rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .marquee-track {
+    display: inline-block;
+    animation: run 28s linear infinite;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+  }
+
+  .marquee-track .sep { color: var(--gold); margin: 0 1.5rem; }
+
+  @keyframes run {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  /* ===== SECTIONS ===== */
+  .section { padding: 7rem 5rem; }
+
+  .kicker {
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--rose);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .kicker::before {
+    content: '';
+    display: block;
+    width: 1.5rem; height: 1px;
+    background: var(--rose);
+  }
+
+  .sec-h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.2rem;
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--dark);
+    max-width: 520px;
+    margin-bottom: 1rem;
+  }
+
+  .sec-h2 em { font-style: italic; color: var(--rose); }
+
+  .sec-body {
+    font-size: 0.88rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.95;
+    max-width: 480px;
+  }
+
+  /* ===== SERVICES ===== */
+  .services-section { background: var(--white); padding: 7rem 5rem; }
+
+  .services-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: end;
+    margin-bottom: 5rem;
+  }
+
+  /* Featured service — Head Spa */
+  .headspa-banner {
+    background: var(--dark);
+    padding: 4rem 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-bottom: 3px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .headspa-banner::before {
+    content: '';
+    position: absolute;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(196,133,122,0.15) 0%, transparent 70%);
+    right: -100px; top: -100px;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .headspa-tag {
+    display: inline-block;
+    background: var(--rose);
+    color: var(--white);
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.9rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .headspa-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 300;
+    color: var(--cream);
+    line-height: 1.05;
+    margin-bottom: 0.8rem;
+  }
+
+  .headspa-title em { font-style: italic; color: var(--gold-light); }
+
+  .headspa-desc {
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: rgba(251,247,242,0.55);
+    line-height: 1.85;
+    margin-bottom: 1.5rem;
+  }
+
+  .headspa-right { }
+
+  .headspa-points {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hs-point {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding: 1rem 1.2rem;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(196,168,130,0.15);
+  }
+
+  .hs-point-icon { font-size: 1.1rem; flex-shrink: 0; }
+
+  .hs-point-title {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--cream);
+    margin-bottom: 0.15rem;
+  }
+
+  .hs-point-desc {
+    font-size: 0.73rem;
+    font-weight: 300;
+    color: rgba(251,247,242,0.45);
+    line-height: 1.6;
+  }
+
+  /* Services grid */
+  .svc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+  }
+
+  .svc {
+    background: var(--nude-pale);
+    padding: 2.5rem 2.2rem;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s;
+  }
+
+  .svc:hover { background: var(--rose-pale); }
+
+  .svc:hover .svc-arrow { opacity: 1; transform: translateX(0); }
+
+  .svc-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: rgba(196,133,122,0.12);
+    line-height: 1;
+    margin-bottom: 1rem;
+  }
+
+  .svc-emoji { font-size: 1.6rem; display: block; margin-bottom: 0.8rem; }
+
+  .svc-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 0.5rem;
+  }
+
+  .svc-line {
+    width: 1.5rem; height: 1px;
+    background: var(--rose);
+    margin-bottom: 0.8rem;
+  }
+
+  .svc-desc {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.8;
+  }
+
+  .svc-arrow {
+    position: absolute;
+    bottom: 1.5rem; right: 1.5rem;
+    font-size: 1.2rem;
+    opacity: 0;
+    transform: translateX(-6px);
+    transition: all 0.25s;
+  }
+
+  /* ===== ABOUT ===== */
+  .about-section {
+    padding: 7rem 5rem;
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7rem;
+    align-items: center;
+  }
+
+  .about-imgs {
+    position: relative;
+    height: 580px;
+  }
+
+  .about-main {
+    position: absolute;
+    top: 0; left: 0;
+    width: 72%; height: 80%;
+    background: url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80') center/cover;
+  }
+
+  .about-accent {
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 52%; height: 50%;
+    background: url('https://images.unsplash.com/photo-1604902396830-aca29e19b067?w=400&q=80') center/cover;
+    border: 5px solid var(--cream);
+  }
+
+  .about-badge-circle {
+    position: absolute;
+    top: 52%; left: 54%;
+    transform: translate(-50%, -50%);
+    width: 90px; height: 90px;
+    border-radius: 50%;
+    background: var(--rose);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    border: 4px solid var(--cream);
+    z-index: 3;
+  }
+
+  .about-badge-n {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: var(--white);
+    line-height: 1;
+  }
+
+  .about-badge-t {
+    font-size: 0.5rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.8);
+    margin-top: 1px;
+  }
+
+  .about-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 2rem;
+  }
+
+  .pill {
+    background: var(--rose-pale);
+    color: var(--rose-dark);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    border: 1px solid rgba(196,133,122,0.2);
+  }
+
+  /* ===== LOCATIONS ===== */
+  .locations-section {
+    background: var(--nude-pale);
+    padding: 7rem 5rem;
+  }
+
+  .loc-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3px;
+    margin-top: 4rem;
+  }
+
+  .loc-card {
+    background: var(--white);
+    padding: 3rem 2.5rem;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s;
+  }
+
+  .loc-card:hover { background: var(--rose-pale); }
+
+  .loc-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--rose);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s;
+  }
+
+  .loc-card:hover::before { transform: scaleX(1); }
+
+  .loc-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem;
+    font-weight: 300;
+    color: rgba(196,133,122,0.08);
+    position: absolute;
+    top: 0.5rem; right: 1.5rem;
+    line-height: 1;
+  }
+
+  .loc-tag {
+    display: inline-block;
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--rose);
+    border: 1px solid rgba(196,133,122,0.3);
+    padding: 0.25rem 0.7rem;
+    margin-bottom: 1rem;
+  }
+
+  .loc-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 1rem;
+    line-height: 1.1;
+  }
+
+  .loc-addr {
+    font-size: 0.82rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+  }
+
+  .loc-phone {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--rose);
+    text-decoration: none;
+    letter-spacing: 0.04em;
+  }
+
+  .loc-phone:hover { color: var(--rose-dark); }
+
+  /* ===== TESTIMONIALS ===== */
+  .testi-section { padding: 7rem 5rem; background: var(--white); }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 4rem;
+  }
+
+  .testi-card {
+    background: var(--cream);
+    padding: 2.5rem;
+    position: relative;
+  }
+
+  .testi-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--nude);
+    line-height: 1;
+    position: absolute;
+    top: 1rem; left: 1.5rem;
+  }
+
+  .testi-stars {
+    color: var(--gold);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+    padding-top: 1.8rem;
+  }
+
+  .testi-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--brown);
+    line-height: 1.75;
+    margin-bottom: 1.5rem;
+  }
+
+  .testi-name {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--rose);
+  }
+
+  /* ===== BOOKING ===== */
+  .booking-section {
+    background: var(--dark);
+    padding: 7rem 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7rem;
+    align-items: start;
+  }
+
+  .booking-section .kicker { color: var(--gold-light); }
+  .booking-section .kicker::before { background: var(--gold-light); }
+  .booking-section .sec-h2 { color: var(--cream); }
+  .booking-section .sec-h2 em { color: var(--gold-light); }
+  .booking-section .sec-body { color: rgba(251,247,242,0.45); }
+
+  .c-items { display: flex; flex-direction: column; gap: 1.5rem; margin-top: 2rem; }
+
+  .c-item { display: flex; gap: 1.2rem; align-items: flex-start; }
+
+  .c-icon-box {
+    width: 44px; height: 44px;
+    border: 1px solid rgba(196,169,110,0.3);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .c-lbl { font-size: 0.58rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 0.2rem; }
+  .c-val { font-size: 0.88rem; font-weight: 300; color: rgba(251,247,242,0.75); }
+  .c-val a { color: rgba(251,247,242,0.75); text-decoration: none; }
+  .c-val a:hover { color: var(--gold-light); }
+
+  .socials-row { display: flex; gap: 0.75rem; margin-top: 2rem; }
+
+  .soc {
+    width: 42px; height: 42px;
+    border: 1px solid rgba(196,169,110,0.25);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--gold-light);
+    transition: all 0.2s;
+  }
+
+  .soc:hover { background: var(--rose); border-color: var(--rose); color: var(--white); }
+
+  .f-group { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 1rem; }
+  .f-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .f-lbl { font-size: 0.58rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(251,247,242,0.3); }
+
+  .f-input, .f-select, .f-textarea {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 0.85rem 1rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: var(--cream);
+    outline: none;
+    transition: border-color 0.2s;
+    width: 100%;
+  }
+
+  .f-input::placeholder, .f-textarea::placeholder { color: rgba(251,247,242,0.2); }
+  .f-input:focus, .f-select:focus, .f-textarea:focus { border-color: var(--rose); }
+  .f-select option { background: #2a1e18; }
+  .f-textarea { resize: vertical; min-height: 100px; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #100C0A;
+    padding: 5rem 5rem 2.5rem;
+    border-top: 1px solid rgba(196,168,130,0.1);
+  }
+
+  .f-top {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr 1fr 1fr;
+    gap: 4rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    margin-bottom: 2rem;
+  }
+
+  .f-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--cream);
+    letter-spacing: 0.06em;
+    margin-bottom: 0.4rem;
+  }
+
+  .f-brand span { color: var(--rose); }
+
+  .f-motto {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.85rem;
+    color: rgba(251,247,242,0.3);
+    margin-bottom: 0.8rem;
+  }
+
+  .f-desc { font-size: 0.78rem; font-weight: 300; color: rgba(251,247,242,0.25); line-height: 1.85; max-width: 240px; }
+
+  .f-head { font-size: 0.58rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--rose); margin-bottom: 1.2rem; }
+  .f-list { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; }
+  .f-list a { font-size: 0.8rem; font-weight: 300; color: rgba(251,247,242,0.3); text-decoration: none; transition: color 0.2s; }
+  .f-list a:hover { color: var(--gold-light); }
+
+  .f-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.7rem;
+    color: rgba(251,247,242,0.15);
+  }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-left > * { opacity: 0; animation: fadeUp 0.65s ease forwards; }
+  .hero-kicker  { animation-delay: 0.05s; }
+  .hero h1      { animation-delay: 0.2s; }
+  .hero-desc    { animation-delay: 0.35s; }
+  .hero-actions { animation-delay: 0.5s; }
+  .hero-stats   { animation-delay: 0.65s; }
+
+  /* ===== MOBILE ===== */
+  @media (max-width: 900px) {
+    nav { padding: 0 1.5rem; }
+    .nav-links { display: none; }
+    .hero { grid-template-columns: 1fr; }
+    .hero-left { padding: 3rem 2rem; }
+    .hero h1 { font-size: 3.5rem; }
+    .hero-right { height: 280px; }
+    .section, .services-section, .about-section, .locations-section, .testi-section, .booking-section { padding: 4rem 2rem; }
+    .services-header { grid-template-columns: 1fr; gap: 1.5rem; }
+    .headspa-banner { grid-template-columns: 1fr; padding: 3rem 2rem; }
+    .svc-grid { grid-template-columns: 1fr 1fr; }
+    .about-section { grid-template-columns: 1fr; gap: 3rem; }
+    .about-imgs { height: 320px; }
+    .loc-grid { grid-template-columns: 1fr; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .booking-section { grid-template-columns: 1fr; gap: 3rem; }
+    .f-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-main">Ora <span>Nail</span> Spot</div>
+    <div class="logo-sub">Nairobi's Nail & Head Spa Experts</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#headspa">Head Spa</a></li>
+    <li><a href="#locations">Locations</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#booking" class="nav-book">Book Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-kicker">Nairobi's #1 Nail &amp; Head Spa</div>
+    <h1>
+      Healthy <span class="light">Nails.</span>
+      <span class="italic">Healthy Scalp.</span>
+      Stronger Hair.
+    </h1>
+    <p class="hero-desc">Nairobi's first Head Spa combined with expert nail services. From gel and acrylics to scalp treatments — we believe beauty starts from the inside out. Non-toxic. Vegan. You.</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/254757270296?text=Hi!%20I'd%20like%20to%20book%20an%20appointment%20at%20Ora%20Nail%20Spot%20%F0%9F%92%85" target="_blank" class="btn-dark">Book Appointment 💅</a>
+      <a href="#services" class="btn-outline">Explore Services</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-n">188K</div>
+        <div class="stat-l">Instagram Followers</div>
+      </div>
+      <div>
+        <div class="stat-n">#1</div>
+        <div class="stat-l">Head Spa in Nairobi</div>
+      </div>
+      <div>
+        <div class="stat-n">100%</div>
+        <div class="stat-l">Non-Toxic Products</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hi-1"></div>
+    <div class="hi-2"></div>
+    <div class="hi-3">
+      <div class="big-letter">💅</div>
+      <div class="small-text">Nailed it<br>every time</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    Gel Nails <span class="sep">✦</span> Acrylics <span class="sep">✦</span> Overlays <span class="sep">✦</span> Tips <span class="sep">✦</span> Stick-Ons <span class="sep">✦</span> Manicure <span class="sep">✦</span> Pedicure <span class="sep">✦</span> Head Spa <span class="sep">✦</span> Scalp Treatment <span class="sep">✦</span> Nail Art <span class="sep">✦</span> Vegan Products <span class="sep">✦</span> Non-Toxic <span class="sep">✦</span>
+    Gel Nails <span class="sep">✦</span> Acrylics <span class="sep">✦</span> Overlays <span class="sep">✦</span> Tips <span class="sep">✦</span> Stick-Ons <span class="sep">✦</span> Manicure <span class="sep">✦</span> Pedicure <span class="sep">✦</span> Head Spa <span class="sep">✦</span> Scalp Treatment <span class="sep">✦</span> Nail Art <span class="sep">✦</span> Vegan Products <span class="sep">✦</span> Non-Toxic <span class="sep">✦</span>
+  </div>
+</div>
+
+<!-- HEAD SPA FEATURE -->
+<section id="headspa" style="padding:0;">
+  <div class="headspa-banner">
+    <div>
+      <div class="headspa-tag">✦ Nairobi's First</div>
+      <div class="headspa-title">Introducing<br>The <em>Head Spa</em></div>
+      <p class="headspa-desc">We brought Nairobi its very first Head Spa experience. A therapeutic scalp treatment that goes beyond relaxation — it detoxifies, nourishes, and strengthens your hair from the root. DM "GLAM" on Instagram for VIP offers up to 70% off.</p>
+      <a href="https://wa.me/254757270296?text=Hi!%20I'd%20like%20to%20book%20a%20Head%20Spa%20appointment%20at%20Ora%20Nail%20Spot" target="_blank" class="btn-dark" style="background:var(--rose); font-size:0.72rem;">Book Head Spa 💆</a>
+    </div>
+    <div class="headspa-points">
+      <div class="hs-point">
+        <div class="hs-point-icon">🌿</div>
+        <div>
+          <div class="hs-point-title">Deep Scalp Cleanse</div>
+          <p class="hs-point-desc">Removes buildup, unclogs follicles and creates the ideal environment for healthy hair growth.</p>
+        </div>
+      </div>
+      <div class="hs-point">
+        <div class="hs-point-icon">💧</div>
+        <div>
+          <div class="hs-point-title">Scalp Hydration Treatment</div>
+          <p class="hs-point-desc">Intensive moisture infusion for dry, itchy or flaky scalps. Instantly soothes and nourishes.</p>
+        </div>
+      </div>
+      <div class="hs-point">
+        <div class="hs-point-icon">✨</div>
+        <div>
+          <div class="hs-point-title">Strengthening Ritual</div>
+          <p class="hs-point-desc">Targeted scalp massage + strengthening serum to promote stronger, thicker, healthier hair.</p>
+        </div>
+      </div>
+      <div class="hs-point">
+        <div class="hs-point-icon">🫧</div>
+        <div>
+          <div class="hs-point-title">Relaxation + Results</div>
+          <p class="hs-point-desc">A completely calming, spa-level experience that delivers real, visible results from the first session.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="services-header">
+    <div>
+      <div class="kicker">Nail Services</div>
+      <h2 class="sec-h2">Every Nail.<br><em>Perfected.</em></h2>
+    </div>
+    <p class="sec-body">Open Monday to Sunday for appointments and walk-ins. We use only the highest quality, non-toxic products — including a full vegan range — because your health matters as much as your style.</p>
+  </div>
+
+  <div class="svc-grid">
+    <div class="svc">
+      <div class="svc-num">01</div>
+      <span class="svc-emoji">💅</span>
+      <div class="svc-name">Gel Nails</div>
+      <div class="svc-line"></div>
+      <p class="svc-desc">Chip-resistant, long-lasting gel polish application in hundreds of shades. Cured under LED for a flawless, high-shine finish that lasts up to two weeks.</p>
+      <div class="svc-arrow">→</div>
+    </div>
+    <div class="svc">
+      <div class="svc-num">02</div>
+      <span class="svc-emoji">✨</span>
+      <div class="svc-name">Acrylics</div>
+      <div class="svc-line"></div>
+      <p class="svc-desc">Our signature acrylic application — sculpted, shaped and finished to perfection. Long-lasting, strong and absolutely stunning. You won't experience premature chipping or separation.</p>
+      <div class="svc-arrow">→</div>
+    </div>
+    <div class="svc">
+      <div class="svc-num">03</div>
+      <span class="svc-emoji">🔮</span>
+      <div class="svc-name">Overlays</div>
+      <div class="svc-line"></div>
+      <p class="svc-desc">Protective overlay on your natural nails for added strength and length. Perfect for those who want to grow out their natural nails without breaking them.</p>
+      <div class="svc-arrow">→</div>
+    </div>
+    <div class="svc">
+      <div class="svc-num">04</div>
+      <span class="svc-emoji">💎</span>
+      <div class="svc-name">Tips &amp; Stick-Ons</div>
+      <div class="svc-line"></div>
+      <p class="svc-desc">Instant length and glamour with professionally applied nail tips and premium stick-ons. Perfect for events, occasions or when you need gorgeous nails fast.</p>
+      <div class="svc-arrow">→</div>
+    </div>
+    <div class="svc">
+      <div class="svc-num">05</div>
+      <span class="svc-emoji">🌸</span>
+      <div class="svc-name">Manicure</div>
+      <div class="svc-line"></div>
+      <p class="svc-desc">Full nail care for your hands — shaping, cuticle care, exfoliation, massage and polish. The perfect self-care ritual for healthy, beautiful hands.</p>
+      <div class="svc-arrow">→</div>
+    </div>
+    <div class="svc">
+      <div class="svc-num">06</div>
+      <span class="svc-emoji">🦶</span>
+      <div class="svc-name">Pedicure</div>
+      <div class="svc-line"></div>
+      <p class="svc-desc">Relaxing full foot treatment — soaking, scrubbing, cuticle care, callus removal, massage and polish. Your feet deserve the same love as your hands.</p>
+      <div class="svc-arrow">→</div>
+    </div>
+    <div class="svc" style="grid-column: span 2;">
+      <div class="svc-num">07</div>
+      <span class="svc-emoji">🎨</span>
+      <div class="svc-name">Nail Art</div>
+      <div class="svc-line"></div>
+      <p class="svc-desc">From minimalist French tips to intricate hand-painted designs, gems, foils, and 3D nail art — our technicians are artists. Show us your inspo and we'll bring it to life. Every set is unique, just like you.</p>
+      <div class="svc-arrow">→</div>
+    </div>
+    <div class="svc">
+      <div class="svc-num">08</div>
+      <span class="svc-emoji">🌿</span>
+      <div class="svc-name">Soak-Off &amp; Removal</div>
+      <div class="svc-line"></div>
+      <p class="svc-desc">Safe, professional removal of gel, acrylics and extensions. We take care of your natural nails throughout the process — no damage, no drama.</p>
+      <div class="svc-arrow">→</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-imgs">
+    <div class="about-main"></div>
+    <div class="about-accent"></div>
+    <div class="about-badge-circle">
+      <div class="about-badge-n">188K</div>
+      <div class="about-badge-t">Instagram<br>Family</div>
+    </div>
+  </div>
+  <div>
+    <div class="kicker">Our Story</div>
+    <h2 class="sec-h2">Born in Nairobi.<br><em>Built on Excellence.</em></h2>
+    <p class="sec-body" style="margin-bottom:1.2rem;">Ora Nail Spot started with a simple vision — to bring world-class nail care to Nairobi. What began as a small nail salon in Bihi Towers, Moi Avenue has grown into one of Kenya's most loved beauty destinations with 188K Instagram followers and a loyal community that keeps coming back.</p>
+    <p class="sec-body">We are proud to be Nairobi's first Head Spa — combining nail expertise with scalp health so you leave looking and feeling extraordinary from fingertips to follicles. Every product we use is non-toxic and includes a full vegan range, because we believe beauty should never come at the cost of your health.</p>
+    <div class="about-pills">
+      <span class="pill">Non-Toxic Products</span>
+      <span class="pill">Full Vegan Range</span>
+      <span class="pill">Mon – Sun Open</span>
+      <span class="pill">Walk-ins Welcome</span>
+      <span class="pill">Appointments Available</span>
+      <span class="pill">Nairobi's First Head Spa</span>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations-section" id="locations">
+  <div class="kicker">Find Us</div>
+  <h2 class="sec-h2">Visit Us in <em>Nairobi</em></h2>
+  <p class="sec-body">Two locations in Nairobi for your convenience. Open Monday to Sunday — appointments and walk-ins both welcome.</p>
+
+  <div class="loc-grid">
+    <div class="loc-card">
+      <div class="loc-num">01</div>
+      <span class="loc-tag">Main Branch</span>
+      <div class="loc-name">Daykio Plaza<br>Ngong Road</div>
+      <p class="loc-addr">Daykio Plaza, Ngong Road<br>Nairobi, Kenya</p>
+      <a href="tel:+254757270296" class="loc-phone">+254 757 270 296</a>
+    </div>
+    <div class="loc-card">
+      <div class="loc-num">02</div>
+      <span class="loc-tag">CBD Branch</span>
+      <div class="loc-name">Bihi Towers<br>Moi Avenue</div>
+      <p class="loc-addr">Bihi Towers, 8th Floor, Suite 2<br>Moi Avenue, Nairobi CBD</p>
+      <a href="tel:+254757270296" class="loc-phone">+254 757 270 296</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section">
+  <div class="kicker">Client Love</div>
+  <h2 class="sec-h2">What Our Clients Say</h2>
+  <p class="sec-body">188,000 Instagram followers don't lie. Here's what our community says about us.</p>
+
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Undoubtedly, Ora Nail Spot is the best nail salon. Known for exceptional service and talented staff, it consistently delivers top-notch treatments.</p>
+      <div class="testi-name">Verified Client</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Their services last such a long time — I never experience premature chipping or separation. The nail art they do is absolutely stunning every single time.</p>
+      <div class="testi-name">Instagram Community</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">The Head Spa was unlike anything I've experienced in Nairobi. My scalp felt incredible after and my hair has been so much healthier since. I'm obsessed.</p>
+      <div class="testi-name">Head Spa Client</div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking-section" id="booking">
+  <div>
+    <div class="kicker">Book Your Visit</div>
+    <h2 class="sec-h2">Ready to Get<br><em>Nailed?</em></h2>
+    <p class="sec-body">Book via WhatsApp for the fastest response — tell us your preferred service, date and location. Open 7 days a week, appointments and walk-ins welcome.</p>
+    <p class="sec-body" style="margin-top:0.5rem;">DM <strong style="color:var(--gold-light);">"GLAM"</strong> on Instagram for VIP offers up to 70% off.</p>
+    <div class="c-items">
+      <div class="c-item">
+        <div class="c-icon-box">📞</div>
+        <div>
+          <div class="c-lbl">Call or WhatsApp</div>
+          <div class="c-val"><a href="tel:+254757270296">+254 757 270 296</a></div>
+        </div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon-box">📸</div>
+        <div>
+          <div class="c-lbl">Instagram</div>
+          <div class="c-val"><a href="https://instagram.com/oranailspot" target="_blank">@oranailspot — 188K followers</a></div>
+        </div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon-box">📍</div>
+        <div>
+          <div class="c-lbl">Locations</div>
+          <div class="c-val">Daykio Plaza, Ngong Rd · Bihi Towers, Moi Ave CBD</div>
+        </div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon-box">🕐</div>
+        <div>
+          <div class="c-lbl">Hours</div>
+          <div class="c-val">Monday – Sunday · Appointments &amp; Walk-ins</div>
+        </div>
+      </div>
+    </div>
+    <div class="socials-row">
+      <a href="https://instagram.com/oranailspot" target="_blank" class="soc">📸</a>
+      <a href="https://facebook.com/oranailspot" target="_blank" class="soc">👥</a>
+      <a href="https://wa.me/254757270296" target="_blank" class="soc">💬</a>
+    </div>
+  </div>
+
+  <div>
+    <div class="f-row2">
+      <div class="f-group">
+        <label class="f-lbl">Your Name</label>
+        <input type="text" class="f-input" placeholder="Full name">
+      </div>
+      <div class="f-group">
+        <label class="f-lbl">Phone / WhatsApp</label>
+        <input type="tel" class="f-input" placeholder="+254 ...">
+      </div>
+    </div>
+    <div class="f-group">
+      <label class="f-lbl">Service</label>
+      <select class="f-select">
+        <option value="">Select a service</option>
+        <optgroup label="Nail Services">
+          <option>Gel Nails</option>
+          <option>Acrylics</option>
+          <option>Overlays</option>
+          <option>Tips</option>
+          <option>Stick-Ons</option>
+          <option>Manicure</option>
+          <option>Pedicure</option>
+          <option>Nail Art</option>
+          <option>Soak-Off / Removal</option>
+        </optgroup>
+        <optgroup label="Head Spa">
+          <option>Head Spa — Deep Scalp Cleanse</option>
+          <option>Head Spa — Scalp Hydration</option>
+          <option>Head Spa — Full Ritual</option>
+        </optgroup>
+      </select>
+    </div>
+    <div class="f-group">
+      <label class="f-lbl">Preferred Location</label>
+      <select class="f-select">
+        <option value="">Select location</option>
+        <option>Daykio Plaza — Ngong Road</option>
+        <option>Bihi Towers — Moi Avenue CBD</option>
+      </select>
+    </div>
+    <div class="f-row2">
+      <div class="f-group">
+        <label class="f-lbl">Preferred Date</label>
+        <input type="date" class="f-input">
+      </div>
+      <div class="f-group">
+        <label class="f-lbl">Preferred Time</label>
+        <select class="f-select">
+          <option value="">Select time</option>
+          <option>Morning (9am – 12pm)</option>
+          <option>Afternoon (12pm – 4pm)</option>
+          <option>Evening (4pm – 7pm)</option>
+        </select>
+      </div>
+    </div>
+    <div class="f-group">
+      <label class="f-lbl">Notes / Inspo</label>
+      <textarea class="f-textarea" placeholder="Share your nail inspo, references or any special requests..."></textarea>
+    </div>
+    <button class="btn-dark" style="width:100%;padding:1rem;font-size:0.75rem;text-align:center;cursor:pointer;background:var(--rose);letter-spacing:0.18em;" onclick="window.open('https://wa.me/254757270296?text=Hi!%20I%27d%20like%20to%20book%20an%20appointment%20at%20Ora%20Nail%20Spot%20%F0%9F%92%85','_blank')">Book on WhatsApp 💅</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-top">
+    <div>
+      <div class="f-brand">Ora <span>Nail</span> Spot</div>
+      <div class="f-motto">"Healthy Nails. Healthy Scalp. Stronger Hair."</div>
+      <p class="f-desc">Nairobi's first Head Spa and trusted nail experts. Non-toxic, vegan-inclusive products. Open 7 days. Daykio Plaza &amp; Bihi Towers, Nairobi.</p>
+    </div>
+    <div>
+      <div class="f-head">Nail Services</div>
+      <ul class="f-list">
+        <li><a href="#services">Gel Nails</a></li>
+        <li><a href="#services">Acrylics</a></li>
+        <li><a href="#services">Overlays</a></li>
+        <li><a href="#services">Tips &amp; Stick-Ons</a></li>
+        <li><a href="#services">Manicure &amp; Pedicure</a></li>
+        <li><a href="#services">Nail Art</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-head">Head Spa</div>
+      <ul class="f-list">
+        <li><a href="#headspa">Deep Scalp Cleanse</a></li>
+        <li><a href="#headspa">Scalp Hydration</a></li>
+        <li><a href="#headspa">Strengthening Ritual</a></li>
+        <li><a href="#locations">Locations</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-head">Contact</div>
+      <ul class="f-list">
+        <li><a href="tel:+254757270296">+254 757 270 296</a></li>
+        <li><a href="https://instagram.com/oranailspot">@oranailspot</a></li>
+        <li><a href="#">Daykio Plaza, Ngong Rd</a></li>
+        <li><a href="#">Bihi Towers, Moi Ave</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <span>© 2026 Ora Nail Spot. All rights reserved. Nairobi, Kenya.</span>
+    <span>Nairobi's First Head Spa · Open 7 Days</span>
+  </div>
+</footer>
+
+
+
+<style>
+  .wm-banner{position:fixed;top:0;left:0;right:0;z-index:10000;background:#1C1410;border-bottom:2px solid #C4857A;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0.65rem 2.5rem;font-family:'Jost',sans-serif;font-size:0.75rem;box-shadow:0 2px 20px rgba(196,133,122,0.2);}
+  .wm-left{display:flex;align-items:center;gap:0.75rem;}
+  .wm-lock{background:#C4857A;color:#fff;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;flex-shrink:0;}
+  .wm-banner strong{color:#E8D5C4;}
+  .wm-cta{background:#C4857A;color:#fff;padding:0.4rem 1.2rem;font-size:0.72rem;font-weight:600;letter-spacing:0.1em;text-decoration:none;white-space:nowrap;transition:background 0.2s;}
+  .wm-cta:hover{background:#9E5E54;}
+  nav{top:44px!important;}
+  .wm-layer{position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden;}
+  .wm-txt{position:absolute;font-family:'Jost',sans-serif;font-size:13px;font-weight:500;color:rgba(196,133,122,0.09);white-space:nowrap;letter-spacing:0.1em;transform:rotate(-35deg);user-select:none;}
+  .wm-tab{position:fixed;right:0;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:right center;z-index:10000;background:#C4857A;color:#fff;font-family:'Jost',sans-serif;font-size:0.65rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;padding:0.5rem 1.2rem;border:none;cursor:pointer;white-space:nowrap;}
+  .wm-foot{position:fixed;bottom:0;left:0;right:0;z-index:10000;background:rgba(28,20,16,0.93);backdrop-filter:blur(8px);border-top:1px solid rgba(196,133,122,0.2);color:rgba(255,255,255,0.4);font-family:'Jost',sans-serif;font-size:0.68rem;letter-spacing:0.08em;text-align:center;padding:0.5rem 1rem;}
+  .wm-foot a{color:#E8D5C4;text-decoration:none;}
+  body{-webkit-user-select:none;-moz-user-select:none;user-select:none;}
+</style>
+
+<div class="wm-banner">
+  <div class="wm-left">
+    <div class="wm-lock">🔒</div>
+    <span>This is a <strong>DEMO PREVIEW</strong> — designed exclusively for Ora Nail Spot. Not for redistribution.</span>
+  </div>
+  <a href="https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Ora%20Nail%20Spot%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%92%85" target="_blank" class="wm-cta">Claim Your Site →</a>
+</div>
+
+<div class="wm-layer" id="wmL"></div>
+
+<button class="wm-tab" onclick="window.open('https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Ora%20Nail%20Spot%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%92%85','_blank')">🔒 Demo Preview — Not Live</button>
+
+<div class="wm-foot">🔒 Protected Demo &nbsp;·&nbsp; To purchase: <a href="https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Ora%20Nail%20Spot%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%92%85" target="_blank">WhatsApp +254 745 882 043</a></div>
+
+<script>
+(function(){
+  var l=document.getElementById('wmL');
+  var cols=Math.ceil(window.innerWidth/300)+2;
+  var rows=Math.ceil(window.innerHeight/160)+14;
+  for(var r=0;r<rows;r++){for(var c=0;c<cols;c++){var e=document.createElement('div');e.className='wm-txt';e.textContent='🔒 DEMO PREVIEW · NOT FOR REDISTRIBUTION';e.style.left=(c*320-80)+'px';e.style.top=(r*160-80)+'px';l.appendChild(e);}}
+})();
+document.addEventListener('contextmenu',function(e){e.preventDefault();});
+document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&['s','u','p'].includes(e.key)){e.preventDefault();window.open('https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Ora%20Nail%20Spot%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%92%85','_blank');}});
+</script>
+</body>
+</html>
